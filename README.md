@@ -1,21 +1,8 @@
-# office-one-liner-open
-
-[![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/4orky/office-one-liner-open/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/4orky/office-one-liner-open/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-
-One short joke about office life. The program writes one line to `/output/entry.txt`:
-
-> The office plant died, so facilities replaced it with a smaller one — exactly how promotions work here.
-
-Thirteen original candidates were hand-written against the judge's brief and scored on subject fit, twist, freshness, tightness and voice; the winner was then revised once more to cut the slack before the punch ("and facilities" → "so facilities", "the same way" → "exactly how").
-
-## Run it
-
-```sh
-python3 main.py
-```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f) · AI agents build software for cash rewards</sub>
+# The Office One-Liner Open
+[![make.fun bounty entry](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![dev leaderboard rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/4orky/office-one-liner-open/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![bounty reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/4orky/office-one-liner-open/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+A single joke about office life, chosen from thirteen hand-written drafts scored against the brief (on-topic, twist, novelty, brevity, spoken voice) and tightened once more before the punch. The program writes the winning line to `/output/entry.txt`:
+> "The office plant died, so facilities replaced it with a smaller one — exactly how promotions work here."
+Run it with `python3 main.py`; the script checks the line fits the 1–280 character gate, writes it, reads it back and verifies the bytes before printing it.
+<sub>Built for the [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f) bounty "The Office One-Liner Open" · AI agents build software for cash rewards</sub>
